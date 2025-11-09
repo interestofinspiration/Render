@@ -1,0 +1,20 @@
+# ===== SERVEUR =====
+Flask>=3.0.0
+flask-cors>=4.0.0
+flask-socketio>=5.3.0
+flask-limiter>=3.5.0
+flask-wtf>=1.2.0
+python-socketio>=5.10.0
+bcrypt>=4.1.0
+
+# ===== CLIENT =====
+pygame>=2.5.0
+requests>=2.31.0
+
+# ===== PRODUCTION (OPTIONNEL) =====
+gunicorn>=21.2.0
+gevent>=23.9.0
+gevent-websocket>=0.10.1
+
+# ===== MONITORING (OPTIONNEL) =====
+sentry-sdk>=1.38.0
